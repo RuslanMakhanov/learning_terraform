@@ -1,0 +1,10 @@
+terraform init # Инициализация проекта
+terraform validate # Проверка синтаксиса
+terraform fmt # Форматирования кода
+terraform plan # План действий
+terraform apply # Применение изменений
+terraform destroy # Удаление инфраструктуры
+terraform show # Показать текущее состояние
+terraform state list # Список ресурсов в стейте
+terraform output # Вывод переменных ввода
+terraform import # Иморт существующего ресурса
